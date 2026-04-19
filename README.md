@@ -6,15 +6,15 @@ App Store 所需的隐私政策和用户协议。
 
 发布后可通过以下地址访问：
 
-- 首页：`https://xiaodigit.github.io/familyledger-privacy/`
-- 隐私政策（中文）：`https://xiaodigit.github.io/familyledger-privacy/privacy-policy.html`
-- 隐私政策（英文）：`https://xiaodigit.github.io/familyledger-privacy/privacy-policy-en.html`
-- 用户协议（中文）：`https://xiaodigit.github.io/familyledger-privacy/terms-of-service.html`
-- 用户协议（英文）：`https://xiaodigit.github.io/familyledger-privacy/terms-of-service-en.html`
+- 首页：`https://peng-xiaodi.github.io/familyledger-privacy/`
+- 隐私政策（中文）：`https://peng-xiaodi.github.io/familyledger-privacy/privacy-policy.html`
+- 隐私政策（英文）：`https://peng-xiaodi.github.io/familyledger-privacy/privacy-policy-en.html`
+- 用户协议（中文）：`https://peng-xiaodi.github.io/familyledger-privacy/terms-of-service.html`
+- 用户协议（英文）：`https://peng-xiaodi.github.io/familyledger-privacy/terms-of-service-en.html`
 
 ## App Store Connect 使用
 
-- **隐私政策 URL**：`https://xiaodigit.github.io/familyledger-privacy/privacy-policy-en.html`
+- **隐私政策 URL**：`https://peng-xiaodi.github.io/familyledger-privacy/privacy-policy-en.html`
 - 如果只上中国区，可用中文版 URL
 
 ## 文件结构
