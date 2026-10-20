@@ -44,7 +44,7 @@
         <a href="index-en.html" class="back-link">← Home</a>
         <a href="privacy-policy.html" class="lang-link">中文 →</a>
         <h1>Privacy Policy</h1>
-        <p class="update-date">Last updated: January 19, 2025</p>
+        <p class="update-date">Last updated: October 20, 2026</p>
 
         <p>Welcome to FamilyLedger (the "App"). This Privacy Policy is designed to help you understand how we handle your information. We take your privacy seriously and are committed to protecting it with the highest standards.</p>
 
@@ -67,13 +67,13 @@
         <h3>2.1 Local Storage</h3>
         <p>All your financial data (including income/expense records, categories, budgets, and member information) is stored locally on your device. Data is managed using Apple's SwiftData framework and stored within your iOS device's sandbox directory, inaccessible to other apps.</p>
 
-        <h3>2.2 iCloud Sync</h3>
-        <p>This App offers optional iCloud sync functionality. When you enable this feature:</p>
+        <h3>2.2 Backups and Sync</h3>
+        <p>This App does not currently provide automatic iCloud or CloudKit sync. You can export backups yourself:</p>
         <ul>
-            <li>Data is synced between your personal devices via Apple iCloud</li>
-            <li>Synced data is stored in your personal iCloud storage space, protected by Apple's encryption standards</li>
-            <li>We cannot access your iCloud data</li>
-            <li>You can disable iCloud sync at any time in the App's settings</li>
+            <li>JSON files provide a complete backup for restoration; CSV files let you review or organize entries</li>
+            <li>The iOS share sheet sends exported files to the destination you choose</li>
+            <li>The developer does not receive your exported ledger files</li>
+            <li>Whether iOS device backups include app data depends on your system settings and Apple services; this is separate from app-provided cloud sync</li>
         </ul>
 
         <h3>2.3 Data Export</h3>
@@ -83,7 +83,7 @@
         <p>This App only uses the following Apple native services:</p>
         <ul>
             <li><strong>StoreKit:</strong> Used to process in-app purchases and subscriptions. Payment information is handled by Apple; we do not access your payment information</li>
-            <li><strong>CloudKit:</strong> Used for iCloud data sync (only after you enable it). Data is stored in your iCloud account</li>
+            <li><strong>WidgetKit and App Groups:</strong> Provide a local ledger summary to this App's widget without sending it to the developer</li>
             <li><strong>UserNotifications:</strong> Used to send local reminder notifications (such as recording reminders). Notifications are generated entirely on-device and do not pass through any server</li>
         </ul>
         <p>This App does not integrate any other third-party services, SDKs, or tracking tools.</p>
@@ -93,17 +93,17 @@
         <ul>
             <li>We do not sell data to advertisers</li>
             <li>We do not share data with analytics companies</li>
-            <li>We cannot respond to government data requests (because we have no data to provide)</li>
+            <li>The developer does not hold your ledger contents and cannot provide the ledger on your device or your exported backups</li>
         </ul>
 
         <h2>5. Data Security</h2>
-        <p>Since your data is stored on your local device or in your personal iCloud, data security depends on:</p>
+        <p>Your ledger is stored on your device, and you control exported files. Data security depends on:</p>
         <ul>
             <li>Your iOS device passcode/biometric protection</li>
-            <li>Apple's iCloud security architecture (end-to-end encryption)</li>
+            <li>The storage location, access permissions, and sharing options you choose for exported files</li>
             <li>iOS app sandbox mechanism (other apps cannot access this App's data)</li>
         </ul>
-        <p>We recommend enabling your iOS device passcode and iCloud two-factor authentication for optimal security protection.</p>
+        <p>We recommend enabling your iOS device passcode, regularly exporting important ledgers, and keeping backup files secure.</p>
 
         <h2>6. Children's Privacy</h2>
         <p>This App is intended for general users and is not directed at children under 13. We do not knowingly collect personal information from children. Since we do not collect any personal information, this App is equally safe for children to use.</p>
@@ -111,8 +111,8 @@
         <h2>7. Data Retention and Deletion</h2>
         <ul>
             <li>Your data remains on your device until you delete the App or manually clear the data</li>
-            <li>Deleting the App will permanently remove all local data</li>
-            <li>Data in iCloud follows Apple's data retention policy</li>
+            <li>Deleting the App removes the local ledger data for that installation</li>
+            <li>Files you exported are not automatically deleted with the App; system device backups are managed by your system settings and the relevant platform services</li>
             <li>You can export or clear data at any time within the App</li>
         </ul>
 
@@ -126,7 +126,7 @@
         </ul>
 
         <p style="margin-top: 40px; padding-top: 16px; border-top: 1px solid #eee; color: #999; font-size: 13px;">
-            © 2025 Xiaodi. All rights reserved.
+            © 2026 Xiaodi. All rights reserved.
         </p>
     </div>
 </body>
